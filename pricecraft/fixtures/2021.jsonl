@@ -1,0 +1,173 @@
+{"error": "price must be between", "id": "pricecraft-321", "input": [" ручка matte wide ", " stationery/consignment/basic ", "4", "1000000.01"]}
+{"error": "price must be a number", "id": "pricecraft-322", "input": [" case #1 matte wide ", " accessories/direct/basic ", "4", "not priced"]}
+{"error": "condition must be", "id": "pricecraft-323", "input": [" sci-fi poster matte wide ", " art/retail/special ", "0", "119.73"]}
+{"error": "condition must be", "id": "pricecraft-324", "input": [" lamp gloss wide ", " home/resale/special ", "6", "120.10"]}
+{"error": "condition must be", "id": "pricecraft-325", "input": [" mug, ceramic gloss wide ", " kitchen/auction/special ", "3.0", "120.47"]}
+{"error": "title and category", "id": "pricecraft-326", "input": [" ", " kitchen/outlet/special ", "5", "120.84"]}
+{"error": "title and category", "id": "pricecraft-327", "input": [" 手袋 gloss wide ", " ", "5", "121.21"]}
+{"error": "price must be between", "id": "pricecraft-extension-144", "input": ["linen telescope outdoor", "secondhand/household", "4", "-Infinity"]}
+{"expected": ["linen bicycle rack outdoor", "secondhand/accessories", 5, -0.0], "id": "pricecraft-extension-145", "input": ["linen bicycle rack outdoor", "secondhand/accessories", "5", "-0"]}
+{"expected": ["linen travel kettle outdoor", "secondhand/equipment", 1, 12.5], "id": "pricecraft-extension-146", "input": ["linen travel kettle outdoor", "secondhand/equipment", "1", "+12.50"]}
+{"expected": ["running shoes gloss wide", "sports/consignment/special", 5, 121.58], "id": "pricecraft-328", "input": [" running shoes gloss wide ", " sports/consignment/special ", "  5", "121.58"]}
+{"expected": ["linen watch strap outdoor", "secondhand/household", 2, 999999.99], "id": "pricecraft-extension-147", "input": ["linen watch strap outdoor", "secondhand/household", "2", " 999999.99 "]}
+{"expected": ["linen book stand outdoor", "secondhand/accessories", 3, 1e-07], "id": "pricecraft-extension-148", "input": ["linen book stand outdoor", "secondhand/accessories", "3", "1e-7"]}
+{"error": "price must be a number", "id": "pricecraft-extension-149", "input": ["linen tuner outdoor", "secondhand/equipment", "4", "1,25"]}
+{"error": "price must be between", "id": "pricecraft-extension-150", "input": ["linen mortar outdoor", "secondhand/household", "5", "1e309"]}
+{"expected": ["bamboo tripod outdoor", "secondhand/accessories", 1, 24.75], "id": "pricecraft-extension-151", "input": ["bamboo tripod outdoor", "secondhand/accessories", "1", " 24.75 "]}
+{"error": "price must be between", "id": "pricecraft-329", "input": [" o'neill jacket gloss wide ", " clothing/direct/special ", "5", "inf"]}
+{"error": "price must be between", "id": "pricecraft-extension-152", "input": ["bamboo folding table outdoor", "secondhand/equipment", "2", "-Infinity"]}
+{"expected": ["10\" speaker gloss wide\nwith instructions", "audio/retail/assorted", 5, 122.32], "id": "pricecraft-330", "input": ["10\" speaker gloss wide\nwith instructions", " audio/retail/assorted ", "5", "122.32"]}
+{"expected": ["bamboo mixer outdoor", "secondhand/household", 3, -0.0], "id": "pricecraft-extension-153", "input": ["bamboo mixer outdoor", "secondhand/household", "3", "-0"]}
+{"expected": ["camera body gloss wide", "electronics/resale/assorted", 5, 0.0], "id": "pricecraft-331", "input": [" camera body gloss wide ", " electronics/resale/assorted ", "5", "0"]}
+{"expected": ["bamboo telescope outdoor", "secondhand/accessories", 4, 12.5], "id": "pricecraft-extension-154", "input": ["bamboo telescope outdoor", "secondhand/accessories", "4", "+12.50"]}
+{"expected": ["wooden stool gloss wide", "home/auction/assorted", 5, 1000000.0], "id": "pricecraft-332", "input": [" wooden stool gloss wide ", " home/auction/assorted ", "5", "1000000"]}
+{"expected": ["toy train gloss wide", "collectibles/outlet/assorted", 5, 250.0], "id": "pricecraft-333", "input": [" toy train gloss wide ", " collectibles/outlet/assorted ", "5", "2.50e2"]}
+{"error": "price must be between", "id": "pricecraft-334", "input": [" rug gloss wide ", " home/trade/assorted ", "5", "NaN"]}
+{"error": "price must be between", "id": "pricecraft-335", "input": [" children’s book gloss wide ", " books/consignment/assorted ", "5", "-0.01"]}
+{"error": "price must be between", "id": "pricecraft-336", "input": [" desk light gloss wide ", " home/direct/assorted ", "5", "1000000.01"]}
+{"expected": ["bamboo bicycle rack outdoor", "secondhand/equipment", 5, 999999.99], "id": "pricecraft-extension-155", "input": ["bamboo bicycle rack outdoor", "secondhand/equipment", "5", " 999999.99 "]}
+{"error": "price must be a number", "id": "pricecraft-337", "input": [" trompeta gloss wide ", " music/retail/reissue ", "5", "not priced"]}
+{"expected": ["bamboo travel kettle outdoor", "secondhand/household", 1, 1e-07], "id": "pricecraft-extension-156", "input": ["bamboo travel kettle outdoor", "secondhand/household", "1", "1e-7"]}
+{"error": "condition must be", "id": "pricecraft-338", "input": [" ручка gloss wide ", " stationery/resale/reissue ", "0", "125.28"]}
+{"error": "condition must be", "id": "pricecraft-339", "input": [" case #1 gloss wide ", " accessories/auction/reissue ", "6", "125.65"]}
+{"error": "condition must be", "id": "pricecraft-340", "input": [" sci-fi poster gloss wide ", " art/outlet/reissue ", "3.0", "126.02"]}
+{"error": "title and category", "id": "pricecraft-341", "input": [" ", " home/trade/reissue ", "1", "126.39"]}
+{"error": "title and category", "id": "pricecraft-342", "input": [" mug, ceramic clear wide ", " ", "1", "126.76"]}
+{"expected": ["café grinder clear wide", "kitchen/direct/reissue", 1, 127.13], "id": "pricecraft-343", "input": [" café grinder clear wide ", " kitchen/direct/reissue ", "  1", "127.13"]}
+{"error": "price must be between", "id": "pricecraft-344", "input": [" 手袋 clear wide ", " clothing/retail/modern ", "1", "inf"]}
+{"expected": ["running shoes clear wide\nwith instructions", "sports/resale/modern", 1, 127.87], "id": "pricecraft-345", "input": ["running shoes clear wide\nwith instructions", " sports/resale/modern ", "1", "127.87"]}
+{"expected": ["o'neill jacket clear wide", "clothing/auction/modern", 1, 0.0], "id": "pricecraft-346", "input": [" o'neill jacket clear wide ", " clothing/auction/modern ", "1", "0"]}
+{"expected": ["10\" speaker clear wide", "audio/outlet/modern", 1, 1000000.0], "id": "pricecraft-347", "input": [" 10\" speaker clear wide ", " audio/outlet/modern ", "1", "1000000"]}
+{"error": "price must be a number", "id": "pricecraft-extension-157", "input": ["bamboo watch strap outdoor", "secondhand/accessories", "2", "1,25"]}
+{"expected": ["camera body clear wide", "electronics/trade/modern", 1, 250.0], "id": "pricecraft-348", "input": [" camera body clear wide ", " electronics/trade/modern ", "1", "2.50e2"]}
+{"error": "price must be between", "id": "pricecraft-349", "input": [" wooden stool clear wide ", " home/consignment/modern ", "1", "NaN"]}
+{"error": "price must be between", "id": "pricecraft-extension-158", "input": ["bamboo book stand outdoor", "secondhand/equipment", "3", "1e309"]}
+{"error": "price must be between", "id": "pricecraft-350", "input": [" toy train clear wide ", " collectibles/direct/modern ", "1", "-0.01"]}
+{"error": "price must be between", "id": "pricecraft-351", "input": [" rug clear wide ", " home/retail/vintage ", "1", "1000000.01"]}
+{"expected": ["bamboo tuner outdoor", "secondhand/household", 4, 24.75], "id": "pricecraft-extension-159", "input": ["bamboo tuner outdoor", "secondhand/household", "4", " 24.75 "]}
+{"error": "price must be a number", "id": "pricecraft-352", "input": [" children’s book clear wide ", " books/resale/vintage ", "1", "not priced"]}
+{"error": "condition must be", "id": "pricecraft-353", "input": [" desk light clear wide ", " home/auction/vintage ", "0", "130.83"]}
+{"error": "condition must be", "id": "pricecraft-354", "input": [" trompeta clear wide ", " music/outlet/vintage ", "6", "131.20"]}
+{"error": "condition must be", "id": "pricecraft-355", "input": [" ручка clear wide ", " stationery/trade/vintage ", "3.0", "131.57"]}
+{"error": "title and category", "id": "pricecraft-356", "input": [" ", " accessories/consignment/vintage ", "1", "131.94"]}
+{"error": "title and category", "id": "pricecraft-357", "input": [" sci-fi poster clear wide ", " ", "1", "132.31"]}
+{"expected": ["lamp natural wide", "home/retail/seasonal", 2, 132.68], "id": "pricecraft-358", "input": [" lamp natural wide ", " home/retail/seasonal ", "  2", "132.68"]}
+{"error": "price must be between", "id": "pricecraft-359", "input": [" mug, ceramic natural wide ", " kitchen/resale/seasonal ", "2", "inf"]}
+{"expected": ["café grinder natural wide\nwith instructions", "kitchen/auction/seasonal", 2, 133.42], "id": "pricecraft-360", "input": ["café grinder natural wide\nwith instructions", " kitchen/auction/seasonal ", "2", "133.42"]}
+{"expected": ["手袋 natural wide", "clothing/outlet/seasonal", 2, 0.0], "id": "pricecraft-361", "input": [" 手袋 natural wide ", " clothing/outlet/seasonal ", "2", "0"]}
+{"expected": ["running shoes natural wide", "sports/trade/seasonal", 2, 1000000.0], "id": "pricecraft-362", "input": [" running shoes natural wide ", " sports/trade/seasonal ", "2", "1000000"]}
+{"expected": ["o'neill jacket natural wide", "clothing/consignment/seasonal", 2, 250.0], "id": "pricecraft-363", "input": [" o'neill jacket natural wide ", " clothing/consignment/seasonal ", "2", "2.50e2"]}
+{"error": "price must be between", "id": "pricecraft-364", "input": [" 10\" speaker natural wide ", " audio/direct/seasonal ", "2", "NaN"]}
+{"error": "price must be between", "id": "pricecraft-365", "input": [" camera body natural wide ", " electronics/retail/basic ", "2", "-0.01"]}
+{"error": "price must be between", "id": "pricecraft-366", "input": [" wooden stool natural wide ", " home/resale/basic ", "2", "1000000.01"]}
+{"error": "price must be a number", "id": "pricecraft-367", "input": [" toy train natural wide ", " collectibles/auction/basic ", "2", "not priced"]}
+{"error": "condition must be", "id": "pricecraft-368", "input": [" rug natural wide ", " home/outlet/basic ", "0", "136.38"]}
+{"error": "condition must be", "id": "pricecraft-369", "input": [" children’s book natural wide ", " books/trade/basic ", "6", "136.75"]}
+{"error": "condition must be", "id": "pricecraft-370", "input": [" desk light natural wide ", " home/consignment/basic ", "3.0", "137.12"]}
+{"error": "title and category", "id": "pricecraft-371", "input": [" ", " music/direct/basic ", "2", "137.49"]}
+{"error": "title and category", "id": "pricecraft-372", "input": [" ручка natural wide ", " ", "2", "137.86"]}
+{"expected": ["case #1 natural wide", "accessories/resale/special", 2, 138.23], "id": "pricecraft-373", "input": [" case #1 natural wide ", " accessories/resale/special ", "  2", "138.23"]}
+{"error": "price must be between", "id": "pricecraft-374", "input": [" sci-fi poster natural wide ", " art/auction/special ", "2", "inf"]}
+{"expected": ["lamp brushed wide\nwith instructions", "home/outlet/special", 3, 138.97], "id": "pricecraft-375", "input": ["lamp brushed wide\nwith instructions", " home/outlet/special ", "3", "138.97"]}
+{"expected": ["mug, ceramic brushed wide", "kitchen/trade/special", 3, 0.0], "id": "pricecraft-376", "input": [" mug, ceramic brushed wide ", " kitchen/trade/special ", "3", "0"]}
+{"expected": ["café grinder brushed wide", "kitchen/consignment/special", 3, 1000000.0], "id": "pricecraft-377", "input": [" café grinder brushed wide ", " kitchen/consignment/special ", "3", "1000000"]}
+{"error": "price must be between", "id": "pricecraft-extension-160", "input": ["bamboo mortar outdoor", "secondhand/accessories", "5", "-Infinity"]}
+{"expected": ["手袋 brushed wide", "clothing/direct/special", 3, 250.0], "id": "pricecraft-378", "input": [" 手袋 brushed wide ", " clothing/direct/special ", "3", "2.50e2"]}
+{"error": "price must be between", "id": "pricecraft-379", "input": [" running shoes brushed wide ", " sports/retail/assorted ", "3", "NaN"]}
+{"error": "price must be between", "id": "pricecraft-380", "input": [" o'neill jacket brushed wide ", " clothing/resale/assorted ", "3", "-0.01"]}
+{"expected": ["steel tripod outdoor", "secondhand/equipment", 1, -0.0], "id": "pricecraft-extension-161", "input": ["steel tripod outdoor", "secondhand/equipment", "1", "-0"]}
+{"error": "price must be between", "id": "pricecraft-381", "input": [" 10\" speaker brushed wide ", " audio/auction/assorted ", "3", "1000000.01"]}
+{"expected": ["steel folding table outdoor", "secondhand/household", 2, 12.5], "id": "pricecraft-extension-162", "input": ["steel folding table outdoor", "secondhand/household", "2", "+12.50"]}
+{"error": "price must be a number", "id": "pricecraft-382", "input": [" camera body brushed wide ", " electronics/outlet/assorted ", "3", "not priced"]}
+{"error": "condition must be", "id": "pricecraft-383", "input": [" wooden stool brushed wide ", " home/trade/assorted ", "0", "141.93"]}
+{"error": "condition must be", "id": "pricecraft-384", "input": [" toy train brushed wide ", " collectibles/consignment/assorted ", "6", "142.30"]}
+{"error": "condition must be", "id": "pricecraft-385", "input": [" rug brushed wide ", " home/direct/assorted ", "3.0", "142.67"]}
+{"error": "title and category", "id": "pricecraft-386", "input": [" ", " books/retail/reissue ", "3", "143.04"]}
+{"error": "title and category", "id": "pricecraft-387", "input": [" desk light brushed wide ", " ", "3", "143.41"]}
+{"expected": ["trompeta brushed wide", "music/auction/reissue", 3, 143.78], "id": "pricecraft-388", "input": [" trompeta brushed wide ", " music/auction/reissue ", "  3", "143.78"]}
+{"error": "price must be between", "id": "pricecraft-389", "input": [" ручка brushed wide ", " stationery/outlet/reissue ", "3", "inf"]}
+{"expected": ["case #1 brushed wide\nwith instructions", "accessories/trade/reissue", 3, 144.52], "id": "pricecraft-390", "input": ["case #1 brushed wide\nwith instructions", " accessories/trade/reissue ", "3", "144.52"]}
+{"expected": ["sci-fi poster brushed wide", "art/consignment/reissue", 3, 0.0], "id": "pricecraft-391", "input": [" sci-fi poster brushed wide ", " art/consignment/reissue ", "3", "0"]}
+{"expected": ["lamp textured wide", "home/direct/reissue", 4, 1000000.0], "id": "pricecraft-392", "input": [" lamp textured wide ", " home/direct/reissue ", "4", "1000000"]}
+{"expected": ["mug, ceramic textured wide", "kitchen/retail/modern", 4, 250.0], "id": "pricecraft-393", "input": [" mug, ceramic textured wide ", " kitchen/retail/modern ", "4", "2.50e2"]}
+{"error": "price must be between", "id": "pricecraft-394", "input": [" café grinder textured wide ", " kitchen/resale/modern ", "4", "NaN"]}
+{"error": "price must be between", "id": "pricecraft-395", "input": [" 手袋 textured wide ", " clothing/auction/modern ", "4", "-0.01"]}
+{"error": "price must be between", "id": "pricecraft-396", "input": [" running shoes textured wide ", " sports/outlet/modern ", "4", "1000000.01"]}
+{"error": "price must be a number", "id": "pricecraft-397", "input": [" o'neill jacket textured wide ", " clothing/trade/modern ", "4", "not priced"]}
+{"error": "condition must be", "id": "pricecraft-398", "input": [" 10\" speaker textured wide ", " audio/consignment/modern ", "0", "147.48"]}
+{"error": "condition must be", "id": "pricecraft-399", "input": [" camera body textured wide ", " electronics/direct/modern ", "6", "147.85"]}
+{"error": "condition must be", "id": "pricecraft-400", "input": [" wooden stool textured wide ", " home/retail/vintage ", "3.0", "148.22"]}
+{"error": "title and category", "id": "pricecraft-401", "input": [" ", " collectibles/resale/vintage ", "4", "148.59"]}
+{"error": "title and category", "id": "pricecraft-402", "input": [" rug textured wide ", " ", "4", "148.96"]}
+{"expected": ["children’s book textured wide", "books/outlet/vintage", 4, 149.33], "id": "pricecraft-403", "input": [" children’s book textured wide ", " books/outlet/vintage ", "  4", "149.33"]}
+{"expected": ["steel mixer outdoor", "secondhand/accessories", 3, 999999.99], "id": "pricecraft-extension-163", "input": ["steel mixer outdoor", "secondhand/accessories", "3", " 999999.99 "]}
+{"error": "price must be between", "id": "pricecraft-404", "input": [" desk light textured wide ", " home/trade/vintage ", "4", "inf"]}
+{"expected": ["steel telescope outdoor", "secondhand/equipment", 4, 1e-07], "id": "pricecraft-extension-164", "input": ["steel telescope outdoor", "secondhand/equipment", "4", "1e-7"]}
+{"error": "price must be a number", "id": "pricecraft-extension-165", "input": ["steel bicycle rack outdoor", "secondhand/household", "5", "1,25"]}
+{"expected": ["trompeta textured wide\nwith instructions", "music/consignment/vintage", 4, 150.07], "id": "pricecraft-405", "input": ["trompeta textured wide\nwith instructions", " music/consignment/vintage ", "4", "150.07"]}
+{"error": "price must be between", "id": "pricecraft-extension-166", "input": ["steel travel kettle outdoor", "secondhand/accessories", "1", "1e309"]}
+{"expected": ["steel watch strap outdoor", "secondhand/equipment", 2, 24.75], "id": "pricecraft-extension-167", "input": ["steel watch strap outdoor", "secondhand/equipment", "2", " 24.75 "]}
+{"expected": ["ручка textured wide", "stationery/direct/vintage", 4, 0.0], "id": "pricecraft-406", "input": [" ручка textured wide ", " stationery/direct/vintage ", "4", "0"]}
+{"error": "price must be between", "id": "pricecraft-extension-168", "input": ["steel book stand outdoor", "secondhand/household", "3", "-Infinity"]}
+{"expected": ["steel tuner outdoor", "secondhand/accessories", 4, -0.0], "id": "pricecraft-extension-169", "input": ["steel tuner outdoor", "secondhand/accessories", "4", "-0"]}
+{"expected": ["steel mortar outdoor", "secondhand/equipment", 5, 12.5], "id": "pricecraft-extension-170", "input": ["steel mortar outdoor", "secondhand/equipment", "5", "+12.50"]}
+{"expected": ["leather tripod outdoor", "secondhand/household", 1, 999999.99], "id": "pricecraft-extension-171", "input": ["leather tripod outdoor", "secondhand/household", "1", " 999999.99 "]}
+{"expected": ["case #1 textured wide", "accessories/retail/seasonal", 4, 1000000.0], "id": "pricecraft-407", "input": [" case #1 textured wide ", " accessories/retail/seasonal ", "4", "1000000"]}
+{"expected": ["leather folding table outdoor", "secondhand/accessories", 2, 1e-07], "id": "pricecraft-extension-172", "input": ["leather folding table outdoor", "secondhand/accessories", "2", "1e-7"]}
+{"expected": ["sci-fi poster textured wide", "art/resale/seasonal", 4, 250.0], "id": "pricecraft-408", "input": [" sci-fi poster textured wide ", " art/resale/seasonal ", "4", "2.50e2"]}
+{"error": "price must be a number", "id": "pricecraft-extension-173", "input": ["leather mixer outdoor", "secondhand/equipment", "3", "1,25"]}
+{"error": "price must be between", "id": "pricecraft-extension-174", "input": ["leather telescope outdoor", "secondhand/household", "4", "1e309"]}
+{"error": "price must be between", "id": "pricecraft-409", "input": [" lamp matte classic ", " home/auction/seasonal ", "5", "NaN"]}
+{"error": "price must be between", "id": "pricecraft-410", "input": [" mug, ceramic matte classic ", " kitchen/outlet/seasonal ", "5", "-0.01"]}
+{"error": "price must be between", "id": "pricecraft-411", "input": [" café grinder matte classic ", " kitchen/trade/seasonal ", "5", "1000000.01"]}
+{"error": "price must be a number", "id": "pricecraft-412", "input": [" 手袋 matte classic ", " clothing/consignment/seasonal ", "5", "not priced"]}
+{"error": "condition must be", "id": "pricecraft-413", "input": [" running shoes matte classic ", " sports/direct/seasonal ", "0", "153.03"]}
+{"expected": ["leather bicycle rack outdoor", "secondhand/accessories", 5, 24.75], "id": "pricecraft-extension-175", "input": ["leather bicycle rack outdoor", "secondhand/accessories", "5", " 24.75 "]}
+{"error": "condition must be", "id": "pricecraft-414", "input": [" o'neill jacket matte classic ", " clothing/retail/basic ", "6", "153.40"]}
+{"error": "price must be between", "id": "pricecraft-extension-176", "input": ["leather travel kettle outdoor", "secondhand/equipment", "1", "-Infinity"]}
+{"expected": ["leather watch strap outdoor", "secondhand/household", 2, -0.0], "id": "pricecraft-extension-177", "input": ["leather watch strap outdoor", "secondhand/household", "2", "-0"]}
+{"error": "condition must be", "id": "pricecraft-415", "input": [" 10\" speaker matte classic ", " audio/resale/basic ", "3.0", "153.77"]}
+{"expected": ["leather book stand outdoor", "secondhand/accessories", 3, 12.5], "id": "pricecraft-extension-178", "input": ["leather book stand outdoor", "secondhand/accessories", "3", "+12.50"]}
+{"expected": ["leather tuner outdoor", "secondhand/equipment", 4, 999999.99], "id": "pricecraft-extension-179", "input": ["leather tuner outdoor", "secondhand/equipment", "4", " 999999.99 "]}
+{"expected": ["leather mortar outdoor", "secondhand/household", 5, 1e-07], "id": "pricecraft-extension-180", "input": ["leather mortar outdoor", "secondhand/household", "5", "1e-7"]}
+{"error": "title and category", "id": "pricecraft-416", "input": [" ", " electronics/auction/basic ", "5", "154.14"]}
+{"error": "price must be a number", "id": "pricecraft-extension-181", "input": ["aluminum tripod compact", "secondhand/accessories", "1", "1,25"]}
+{"error": "title and category", "id": "pricecraft-417", "input": [" wooden stool matte classic ", " ", "5", "154.51"]}
+{"expected": ["toy train matte classic", "collectibles/trade/basic", 5, 154.88], "id": "pricecraft-418", "input": [" toy train matte classic ", " collectibles/trade/basic ", "  5", "154.88"]}
+{"error": "price must be between", "id": "pricecraft-419", "input": [" rug matte classic ", " home/consignment/basic ", "5", "inf"]}
+{"expected": ["children’s book matte classic\nwith instructions", "books/direct/basic", 5, 155.62], "id": "pricecraft-420", "input": ["children’s book matte classic\nwith instructions", " books/direct/basic ", "5", "155.62"]}
+{"expected": ["desk light matte classic", "home/retail/special", 5, 0.0], "id": "pricecraft-421", "input": [" desk light matte classic ", " home/retail/special ", "5", "0"]}
+{"expected": ["trompeta matte classic", "music/resale/special", 5, 1000000.0], "id": "pricecraft-422", "input": [" trompeta matte classic ", " music/resale/special ", "5", "1000000"]}
+{"expected": ["ручка matte classic", "stationery/auction/special", 5, 250.0], "id": "pricecraft-423", "input": [" ручка matte classic ", " stationery/auction/special ", "5", "2.50e2"]}
+{"error": "price must be between", "id": "pricecraft-424", "input": [" case #1 matte classic ", " accessories/outlet/special ", "5", "NaN"]}
+{"error": "price must be between", "id": "pricecraft-425", "input": [" sci-fi poster matte classic ", " art/trade/special ", "5", "-0.01"]}
+{"error": "price must be between", "id": "pricecraft-426", "input": [" lamp gloss classic ", " home/consignment/special ", "1", "1000000.01"]}
+{"error": "price must be a number", "id": "pricecraft-427", "input": [" mug, ceramic gloss classic ", " kitchen/direct/special ", "1", "not priced"]}
+{"error": "condition must be", "id": "pricecraft-428", "input": [" café grinder gloss classic ", " kitchen/retail/assorted ", "0", "158.58"]}
+{"error": "condition must be", "id": "pricecraft-429", "input": [" 手袋 gloss classic ", " clothing/resale/assorted ", "6", "158.95"]}
+{"error": "condition must be", "id": "pricecraft-430", "input": [" running shoes gloss classic ", " sports/auction/assorted ", "3.0", "159.32"]}
+{"error": "title and category", "id": "pricecraft-431", "input": [" ", " clothing/outlet/assorted ", "1", "159.69"]}
+{"error": "title and category", "id": "pricecraft-432", "input": [" 10\" speaker gloss classic ", " ", "1", "160.06"]}
+{"expected": ["camera body gloss classic", "electronics/consignment/assorted", 1, 160.43], "id": "pricecraft-433", "input": [" camera body gloss classic ", " electronics/consignment/assorted ", "  1", "160.43"]}
+{"error": "price must be between", "id": "pricecraft-434", "input": [" wooden stool gloss classic ", " home/direct/assorted ", "1", "inf"]}
+{"expected": ["toy train gloss classic\nwith instructions", "collectibles/retail/reissue", 1, 161.17], "id": "pricecraft-435", "input": ["toy train gloss classic\nwith instructions", " collectibles/retail/reissue ", "1", "161.17"]}
+{"expected": ["rug gloss classic", "home/resale/reissue", 1, 0.0], "id": "pricecraft-436", "input": [" rug gloss classic ", " home/resale/reissue ", "1", "0"]}
+{"expected": ["children’s book gloss classic", "books/auction/reissue", 1, 1000000.0], "id": "pricecraft-437", "input": [" children’s book gloss classic ", " books/auction/reissue ", "1", "1000000"]}
+{"expected": ["desk light gloss classic", "home/outlet/reissue", 1, 250.0], "id": "pricecraft-438", "input": [" desk light gloss classic ", " home/outlet/reissue ", "1", "2.50e2"]}
+{"error": "price must be between", "id": "pricecraft-extension-182", "input": ["aluminum folding table compact", "secondhand/equipment", "2", "1e309"]}
+{"error": "price must be between", "id": "pricecraft-439", "input": [" trompeta gloss classic ", " music/trade/reissue ", "1", "NaN"]}
+{"expected": ["aluminum mixer compact", "secondhand/household", 3, 24.75], "id": "pricecraft-extension-183", "input": ["aluminum mixer compact", "secondhand/household", "3", " 24.75 "]}
+{"error": "price must be between", "id": "pricecraft-440", "input": [" ручка gloss classic ", " stationery/consignment/reissue ", "1", "-0.01"]}
+{"error": "price must be between", "id": "pricecraft-extension-184", "input": ["aluminum telescope compact", "secondhand/accessories", "4", "-Infinity"]}
+{"error": "price must be between", "id": "pricecraft-441", "input": [" case #1 gloss classic ", " accessories/direct/reissue ", "1", "1000000.01"]}
+{"expected": ["aluminum bicycle rack compact", "secondhand/equipment", 5, -0.0], "id": "pricecraft-extension-185", "input": ["aluminum bicycle rack compact", "secondhand/equipment", "5", "-0"]}
+{"error": "price must be a number", "id": "pricecraft-442", "input": [" sci-fi poster gloss classic ", " art/retail/modern ", "1", "not priced"]}
+{"expected": ["aluminum travel kettle compact", "secondhand/household", 1, 12.5], "id": "pricecraft-extension-186", "input": ["aluminum travel kettle compact", "secondhand/household", "1", "+12.50"]}
+{"error": "condition must be", "id": "pricecraft-443", "input": [" lamp clear classic ", " home/resale/modern ", "0", "164.13"]}
+{"error": "condition must be", "id": "pricecraft-444", "input": [" mug, ceramic clear classic ", " kitchen/auction/modern ", "6", "164.50"]}
+{"error": "condition must be", "id": "pricecraft-445", "input": [" café grinder clear classic ", " kitchen/outlet/modern ", "3.0", "164.87"]}
+{"error": "title and category", "id": "pricecraft-446", "input": [" ", " clothing/trade/modern ", "2", "165.24"]}
+{"error": "title and category", "id": "pricecraft-447", "input": [" running shoes clear classic ", " ", "2", "165.61"]}
+{"expected": ["o'neill jacket clear classic", "clothing/direct/modern", 2, 165.98], "id": "pricecraft-448", "input": [" o'neill jacket clear classic ", " clothing/direct/modern ", "  2", "165.98"]}
+{"error": "price must be between", "id": "pricecraft-449", "input": [" 10\" speaker clear classic ", " audio/retail/vintage ", "2", "inf"]}
+{"expected": ["camera body clear classic\nwith instructions", "electronics/resale/vintage", 2, 166.72], "id": "pricecraft-450", "input": ["camera body clear classic\nwith instructions", " electronics/resale/vintage ", "2", "166.72"]}
